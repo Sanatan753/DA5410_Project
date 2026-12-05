@@ -1,0 +1,8 @@
+fruit,group,n,fruits,RMSE_pred_fruit_mean,MAE_pred_fruit_mean,R2_pred_fruit_mean,RMSE_pred_variety_mean,MAE_pred_variety_mean,R2_pred_variety_mean,RMSE_pred_pls,MAE_pred_pls,R2_pred_pls
+Guava,Guava (all),324,159,2.217,1.848,-0.003,1.578,1.23,0.492,2.012,1.429,0.174
+Guava,Red guava,136,67,2.011,1.687,-1.718,1.237,1.021,-0.028,1.516,1.198,-0.544
+Guava,Thai guava,11,4,3.105,2.975,-11.202,1.044,0.989,-0.379,1.58,1.474,-2.162
+Guava,White guava,177,88,2.301,1.902,-0.6,1.821,1.405,-0.002,2.343,1.604,-0.658
+Mango,Mango (all),116,53,5.241,4.712,-0.044,2.565,2.005,0.75,2.944,2.411,0.671
+Mango,Neelam,54,27,5.65,5.176,-3.142,2.843,2.165,-0.049,3.111,2.663,-0.256
+Mango,Totapuri,62,26,4.858,4.307,-3.694,2.296,1.865,-0.049,2.79,2.192,-0.548
